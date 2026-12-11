@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .vercel
 
 .venv/
@@ -5,3 +6,24 @@ __pycache__/
 node_modules/
 .env
 .env.*
+=======
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+
+# Environment and secrets
+.env
+.env.local
+*.env
+
+# Build output
+dist/
+build/
+.next/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+>>>>>>> 3c45308587c08b3405aef5acdd96b4f5ca9d405f
