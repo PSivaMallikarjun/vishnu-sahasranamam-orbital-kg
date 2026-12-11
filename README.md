@@ -1,6 +1,6 @@
 # Vishnu Sahasranamam — Orbital Knowledge Graph
 
-An orbital knowledge graph of the Vishnu Sahasranamam, built with Antigravity.
+An orbital knowledge graph of the Vishnu Sahasranamam,
 
 **Live site:** https://vishnu-sahasranamam-kg.vercel.app
 
